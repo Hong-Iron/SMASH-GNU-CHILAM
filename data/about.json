@@ -1,0 +1,34 @@
+{
+ "region": "경남 진주시 칠암동",
+ "nameEn": "Gyeongsang National University Chilam Campus",
+ "added": "2026-11-01T02:27",
+ "rank": 65,
+ "total": 337,
+ "nearby": [
+  {
+   "code": "YIT",
+   "campus": "연암공과대학교",
+   "km": 1.6
+  },
+  {
+   "code": "CNUE",
+   "campus": "진주교육대학교",
+   "km": 2.7
+  },
+  {
+   "code": "GNU",
+   "campus": "경상국립대학교 가좌캠퍼스",
+   "km": 2.7
+  },
+  {
+   "code": "JHC",
+   "campus": "진주보건대학교",
+   "km": 3.3
+  },
+  {
+   "code": "MASAN",
+   "campus": "마산대학교",
+   "km": 38.3
+  }
+ ]
+}
